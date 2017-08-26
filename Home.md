@@ -5,7 +5,7 @@ Welcome to the **SpicePyBot** wiki!
 
 <p align="center">
 <img src="./img/searchBot.png" width="160">
-
+&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="./img/startBot.png" width="160">
 </p>
 
