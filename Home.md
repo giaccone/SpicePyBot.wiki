@@ -37,3 +37,41 @@ The netlist can be written directly in the Bot using the command:
 <img src="./img/byBOT_3.png" width="160">
 </p>
 
+## Sending a text file including the netlist to the Bot
+
+The netlist can be written on a text file. It is **not** required `.net` or `.cir` extension. The common .txt extension can be safely used.
+
+**Advise**: do not use rich text formatting. *Plain text* is the best option.
+
+Referring to the AC network documented in SpicePy (see section [AC analysis](https://github.com/giaccone/SpicePy/wiki/Examples)), one can write the netlist in its preferred text editor. Here we refer to the text editor embedded in Solid Explored (an Android File manager). However, any text editor is good enough for this task.
+
+Below you can see the text file created directly in the internal memory of the smartphone (left) and its content (right).
+
+<p align="center">
+<img src="./img/byFILE_1.png" width="160">
+&nbsp;&nbsp;&nbsp;
+<img src="./img/byFILE_2.png" width="160">
+</p>
+
+Once you have the file, send it as a document to the BOT using the clip button (below, left figure). As soon as you send the file the Bot reads and send you the netlist (below center) and the circuit solution (below right).
+
+<p align="center">
+<img src="./img/byFILE_3.png" width="160">
+&nbsp;&nbsp;&nbsp;
+<img src="./img/byFILE_4.png" width="160">
+&nbsp;&nbsp;&nbsp;
+<img src="./img/byFILE_5.png" width="160">
+</p>
+
+As a side note, one can shift between cartesian and polar representation of the results (for AC analysis) through the command
+
+`complex_repr`
+
+The switch from cartesian to polar is shown below on the left. Afterward, uploading again the network the results shown below on the right are obtained.
+
+<p align="center">
+<img src="./img/complexREPR_1.png" width="160">
+&nbsp;&nbsp;&nbsp;
+<img src="./img/complexREPR_2.png" width="160">
+</p>
+
