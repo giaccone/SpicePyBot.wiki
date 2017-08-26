@@ -65,7 +65,7 @@ Once you have the file, send it as a document to the BOT using the clip button (
 
 As a side note, one can shift between cartesian and polar representation of the results (for AC analysis) through the command
 
-`complex_repr`
+`/complex_repr`
 
 The switch from cartesian to polar is shown below on the left. Afterward, uploading again the network the results shown below on the right are obtained.
 
