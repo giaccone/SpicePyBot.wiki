@@ -5,7 +5,7 @@ Welcome to the **SpicePyBot** wiki!
 
 <p align="center">
 <img src="./img/searchBot.png" width="160">
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <img src="./img/startBot.png" width="160">
 </p>
 
@@ -31,9 +31,9 @@ The netlist can be written directly in the Bot using the command:
 
 <p align="center">
 <img src="./img/byBOT_1.png" width="160">
-
+&nbsp;&nbsp;&nbsp;
 <img src="./img/byBOT_2.png" width="160">
-
+&nbsp;&nbsp;&nbsp;
 <img src="./img/byBOT_3.png" width="160">
 </p>
 
