@@ -1,6 +1,6 @@
 Welcome to the **SpicePyBot** wiki!
 
-#Introduction
+# Introduction
 **SpicePyBot** is a [Telegram](https://telegram.org/) Bot. Once you have Telegram installed on your smartphone (or tablet or laptop) you just need to look for it as **@SpicePyBot** (below to the left) and start chatting with it (below to the right).
 
 <p align="center">
@@ -9,7 +9,7 @@ Welcome to the **SpicePyBot** wiki!
 <img src="./img/startBot.png" width="160">
 </p>
 
-#How to use the Bot
+# How to use the Bot
 In this section I assume you know what a _netlist_ is. If this is not the case please read the related SpicePy [documentatio](https://github.com/giaccone/SpicePy/wiki/User's-guide). Also SpicePy [examples](https://github.com/giaccone/SpicePy/wiki/Examples) can clarify the _netlist_ concept.
 
 Assuming you what a _netlist_ is, there are two available approaches for using the Bot:
