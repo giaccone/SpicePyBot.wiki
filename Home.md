@@ -75,3 +75,14 @@ The switch from cartesian to polar is shown below on the left. Afterward, upload
 <img src="./img/complexREPR_2.png" width="160">
 </p>
 
+# Other aspects
+
+In some cases, like transient analyses for example, the output is not given in text form. The result is a plot including varables specified by the user in the netlist. As shown below: netlist (left) and results (center/right).
+
+<p align="center">
+<img src="./img/tran_netlist.png" width="160">
+&nbsp;&nbsp;&nbsp;
+<img src="./img/tran_results1.png" width="160">
+&nbsp;&nbsp;&nbsp;
+<img src="./img/tran_results2.png" width="160">
+</p>
